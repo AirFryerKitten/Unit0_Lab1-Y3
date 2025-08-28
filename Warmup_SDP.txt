@@ -1,0 +1,12 @@
+1. The purpose of OOP is to make code easier read and write. It also cuts down on space.
+
+2. 2 factions destined for war. The generals of these navies (the players) line up their navy on a 10x10 board both factions have 5 ships, 1x5, 1x4, 1x3, 1x3 1x2. A coin is flipped to see who goes first
+The generals fire a missile at the enemy's navy one turn at a time. The status of the missle will be displayed being "Hit" or "Miss". A ship is sunk when all tills a ship was on are hit. The game ends when one navy sinks all the enemy's ships
+
+3. Displaying rules, Making the board, Placing COM ships 
+
+4. Displaying board, Placing ships, making sure ships dont over lap with each other or go Out of Bounds
+
+5. display boards, let player shoot missile, displaying result of missile (hit or miss), computer turn, 
+
+6. Displaying the winner, ending gameplay loop,
